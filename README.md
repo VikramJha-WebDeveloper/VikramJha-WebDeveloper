@@ -9,7 +9,7 @@ I'm passionate about turning ideas into working products and constantly learning
 ![JavaScript](https://img.shields.io/badge/-JavaScript-yellow?style=flat&logo=javascript)  ![HTML5](https://img.shields.io/badge/-HTML5-orange?style=flat&logo=html5&logoColor=white)  ![CSS3](https://img.shields.io/badge/-CSS3-blue?style=flat&logo=css3)
 
 **Frontend:**  
-![React](https://img.shields.io/badge/-React-20232A?style=flat&logo=react)  ![Bootstrap](https://img.shields.io/badge/-Bootstrap-purple?style=flat&logo=bootstrap)
+![React](https://img.shields.io/badge/-React-20232A?style=flat&logo=react) ![Redux Toolkit](https://img.shields.io/badge/-Redux_Toolkit-764ABC?style=flat&logo=redux&logoColor=white)  ![Bootstrap](https://img.shields.io/badge/-Bootstrap-purple?style=flat&logo=bootstrap)
 
 **Backend & Database:**  
 ![Node.js](https://img.shields.io/badge/-Node.js-green?style=flat&logo=node.js)  ![Express.js](https://img.shields.io/badge/-Express.js-black?style=flat&logo=express)  ![MongoDB](https://img.shields.io/badge/-MongoDB-4EA94B?style=flat&logo=mongodb)
